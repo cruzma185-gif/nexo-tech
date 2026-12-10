@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXO Tech - Vitrina de hardware, periféricos, monitores y audio de precisión para espacios de trabajo modernos.">
+  <title>NEXO Tech | Vitrina de Hardware y Periféricos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenido">
+      <div class="marca">
+        <span class="marca-icono" aria-hidden="true">NX</span>
+        <span class="marca-texto">NEXO <strong>Tech</strong></span>
+      </div>
+
+      <div class="controles-cabecera">
+        <button type="button" id="btn-tema" class="btn-tema" aria-label="Cambiar entre tema claro y oscuro">
+          <span id="icono-tema" aria-hidden="true">🌙</span>
+          <span id="texto-tema">Oscuro</span>
+        </button>
+
+        <button type="button" id="btn-menu" class="btn-hamburguesa" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú de navegación">
+          <span class="linea-hamburguesa"></span>
+          <span class="linea-hamburguesa"></span>
+          <span class="linea-hamburguesa"></span>
+        </button>
+      </div>
+
+      <nav id="nav-principal" class="nav-principal" aria-label="Navegación principal">
+        <ul class="nav-lista">
+          <li><a href="#inicio" class="nav-enlace">Inicio</a></li>
+          <li><a href="#equipos" class="nav-enlace">Equipos</a></li>
+          <li><a href="#comparativa" class="nav-enlace">Comparativa</a></li>
+          <li><a href="#contacto" class="nav-enlace">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECCIÓN 1: INICIO / HERO -->
+    <section id="inicio" class="seccion-hero">
+      <div class="contenedor hero-rejilla">
+        <div class="hero-texto">
+          <span class="etiqueta-destacada">Catálogo Técnico 2026</span>
+          <h1>Hardware de precisión para tu espacio de trabajo</h1>
+          <p class="hero-descripcion">
+            Descubre periféricos mecánicos, monitores calibrados y equipos de audio diseñados para ofrecer rendimiento constante, ergonomía y estética minimalista.
+          </p>
+          <div class="hero-acciones">
+            <a href="#equipos" class="btn btn-primario">Explorar catálogo</a>
+            <a href="#comparativa" class="btn btn-secundario">Ver comparativa</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="hero-logo-marco">
+            <img src="img/logo.svg" alt="Logotipo de NEXO Tech">
+          </div>
+          <figcaption class="hero-visual-descripcion">
+            Ingeniería, periféricos mecánicos y hardware minimalista para tu espacio de trabajo.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: EQUIPOS Y ACCESORIOS (18 PRODUCTOS) -->
+    <section id="equipos" class="seccion">
+      <div class="contenedor">
+        <header class="encabezado-seccion">
+          <h2>Equipos y Accesorios</h2>
+          <p>Filtra por categoría para explorar nuestro catálogo de hardware y accesorios.</p>
+        </header>
+
+        <div class="controles-catalogo">
+          <div class="barra-filtros" role="group" aria-label="Filtrar productos por categoría">
+            <button type="button" class="btn-filtro activo" data-categoria="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="btn-filtro" data-categoria="perifericos" aria-pressed="false">Periféricos</button>
+            <button type="button" class="btn-filtro" data-categoria="monitores" aria-pressed="false">Monitores</button>
+            <button type="button" class="btn-filtro" data-categoria="audio" aria-pressed="false">Audio</button>
+          </div>
+        </div>
+
+        <p id="contador-productos" class="contador-productos" aria-live="polite">Mostrando 18 de 18 equipos</p>
+
+        <div class="rejilla-productos" id="rejilla-productos">
+          <!-- 1. teclado1.jpg -->
+          <article class="tarjeta-producto" data-categoria="perifericos">
+            <figure class="tarjeta-imagen">
+              <img src="img/teclado1.jpg" alt="Teclado mecánico blanco NEXO Key75 Celeste Edition con teclas en color celeste">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Periféricos</span>
+                <span class="precio">L 3,490</span>
+              </div>
+              <h3>NEXO Key75 Celeste</h3>
+              <p>Teclado mecánico compacto 75% en chasis blanco con teclas PBT en tono celeste y switches táctiles.</p>
+            </div>
+          </article>
+
+          <!-- 2. monitor3.jpg -->
+          <article class="tarjeta-producto" data-categoria="monitores">
+            <figure class="tarjeta-imagen">
+              <img src="img/monitor3.jpg" alt="Monitor curvo NEXO View27 2K QHD de 27 pulgadas">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Monitores</span>
+                <span class="precio">L 8,490</span>
+              </div>
+              <h3>NEXO View27 2K QHD</h3>
+              <p>Monitor curvo de 27 pulgadas con resolución 2K QHD, tasa de 165 Hz y cobertura cromática 99% sRGB.</p>
+            </div>
+          </article>
+
+          <!-- 3. audifonos1.webp -->
+          <article class="tarjeta-producto" data-categoria="audio">
+            <figure class="tarjeta-imagen">
+              <img src="img/audifonos1.webp" alt="Audífonos inalámbricos negros NEXO Sonic RGB Wireless con micrófono ajustable">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Audio</span>
+                <span class="precio">L 2,690</span>
+              </div>
+              <h3>NEXO Sonic RGB Wireless</h3>
+              <p>Audífonos inalámbricos circumaurales con iluminación LED lateral, micrófono abatible y sonido 7.1.</p>
+            </div>
+          </article>
+
+          <!-- 4. mouse1.jpg -->
+          <article class="tarjeta-producto" data-categoria="perifericos">
+            <figure class="tarjeta-imagen">
+              <img src="img/mouse1.jpg" alt="Mouse inalámbrico amarillo NEXO Volt M1 con estación de carga magnética RGB">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Periféricos</span>
+                <span class="precio">L 2,390</span>
+              </div>
+              <h3>NEXO Volt M1 + Dock</h3>
+              <p>Mouse inalámbrico ultraligero en acabado amarillo con base de carga magnética RGB incluida.</p>
+            </div>
+          </article>
+
+          <!-- 5. pantallapanoramica1.jpg -->
+          <article class="tarjeta-producto" data-categoria="monitores">
+            <figure class="tarjeta-imagen">
+              <img src="img/pantallapanoramica1.jpg" alt="Pantalla panorámica curva NEXO Panorama 34 Pro sobre escritorio">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Monitores</span>
+                <span class="precio">L 12,900</span>
+              </div>
+              <h3>NEXO Panorama 34 Pro</h3>
+              <p>Pantalla panorámica curva de 34 pulgadas WQHD a 144 Hz con función multipantalla PBP.</p>
+            </div>
+          </article>
+
+          <!-- 6. microfono1.jpg -->
+          <article class="tarjeta-producto" data-categoria="audio">
+            <figure class="tarjeta-imagen">
+              <img src="img/microfono1.jpg" alt="Micrófono condensador USB NEXO PrismCast RGB con rejilla iluminada">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Audio</span>
+                <span class="precio">L 2,790</span>
+              </div>
+              <h3>NEXO PrismCast RGB</h3>
+              <p>Micrófono condensador USB de 24 bits con rejilla iluminada RGB y sensor táctil superior de silencio.</p>
+            </div>
+          </article>
+
+          <!-- 7. teclado2.jpg -->
+          <article class="tarjeta-producto" data-categoria="perifericos">
+            <figure class="tarjeta-imagen">
+              <img src="img/teclado2.jpg" alt="Teclado mecánico oscuro NEXO Carbon TKL con retroiluminación celeste y tecla Escape roja">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Periféricos</span>
+                <span class="precio">L 3,190</span>
+              </div>
+              <h3>NEXO Carbon TKL</h3>
+              <p>Teclado mecánico Tenkeyless en grafito oscuro con tecla Escape roja e iluminación LED celeste.</p>
+            </div>
+          </article>
+
+          <!-- 8. monitor2.jpg -->
+          <article class="tarjeta-producto" data-categoria="monitores">
+            <figure class="tarjeta-imagen">
+              <img src="img/monitor2.jpg" alt="Monitor curvo NEXO Crimson27 de 27 pulgadas con soporte deportivo rojo">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Monitores</span>
+                <span class="precio">L 6,790</span>
+              </div>
+              <h3>NEXO Crimson27 180Hz</h3>
+              <p>Monitor curvo de 27 pulgadas a 180 Hz con tiempo de respuesta de 1 ms y soporte ergonómico deportivo.</p>
+            </div>
+          </article>
+
+          <!-- 9. audifonos2.jpg -->
+          <article class="tarjeta-producto" data-categoria="audio">
+            <figure class="tarjeta-imagen">
+              <img src="img/audifonos2.jpg" alt="Audífonos blancos NEXO Arctic Studio White con diadema negra y micrófono">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Audio</span>
+                <span class="precio">L 2,490</span>
+              </div>
+              <h3>NEXO Arctic Studio</h3>
+              <p>Audífonos cerrados en blanco glaciar con drivers de 50 mm, peso ultraligero y micrófono desmontable.</p>
+            </div>
+          </article>
+
+          <!-- 10. mouse3.jpg -->
+          <article class="tarjeta-producto" data-categoria="perifericos">
+            <figure class="tarjeta-imagen">
+              <img src="img/mouse3.jpg" alt="Mouse inalámbrico negro mate NEXO Stealth Pro con base de carga RGB">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Periféricos</span>
+                <span class="precio">L 2,590</span>
+              </div>
+              <h3>NEXO Stealth Pro Dock</h3>
+              <p>Mouse inalámbrico negro mate de 59 g con switches ópticos y base de carga magnética con anillo RGB.</p>
+            </div>
+          </article>
+
+          <!-- 11. pantallapanoramica2.webp -->
+          <article class="tarjeta-producto" data-categoria="monitores">
+            <figure class="tarjeta-imagen">
+              <img src="img/pantallapanoramica2.webp" alt="Pantalla panorámica curva NEXO Horizon 34 IPS con pedestal plateado">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Monitores</span>
+                <span class="precio">L 14,500</span>
+              </div>
+              <h3>NEXO Horizon 34 IPS</h3>
+              <p>Pantalla panorámica IPS de 34 pulgadas con brillo HDR 400, puerto USB-C 90W y base metálica.</p>
+            </div>
+          </article>
+
+          <!-- 12. microfono2.jpg -->
+          <article class="tarjeta-producto" data-categoria="audio">
+            <figure class="tarjeta-imagen">
+              <img src="img/microfono2.jpg" alt="Micrófono de estudio NEXO VoxStudio Pro con montura en U y filtro antipop">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Audio</span>
+                <span class="precio">L 3,290</span>
+              </div>
+              <h3>NEXO VoxStudio Pro</h3>
+              <p>Micrófono condensador de estudio con suspensión antivibración, filtro antipop y soporte metálico en U.</p>
+            </div>
+          </article>
+
+          <!-- 13. teclado3.jpg -->
+          <article class="tarjeta-producto" data-categoria="perifericos">
+            <figure class="tarjeta-imagen">
+              <img src="img/teclado3.jpg" alt="Teclado mecánico compacto NEXO Mint65 Wireless blanco con teclas verde menta">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Periféricos</span>
+                <span class="precio">L 2,890</span>
+              </div>
+              <h3>NEXO Mint65 Wireless</h3>
+              <p>Teclado mecánico compacto 65% blanco y verde menta con aislamiento acústico interno y triple conexión.</p>
+            </div>
+          </article>
+
+          <!-- 14. monitor1.jpg -->
+          <article class="tarjeta-producto" data-categoria="monitores">
+            <figure class="tarjeta-imagen">
+              <img src="img/monitor1.jpg" alt="Monitor curvo NEXO Curve24 FHD con soporte metálico estilizado">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Monitores</span>
+                <span class="precio">L 4,890</span>
+              </div>
+              <h3>NEXO Curve24 FHD</h3>
+              <p>Monitor curvo de 24 pulgadas Full HD a 165 Hz con panel de alto contraste y filtro de luz azul.</p>
+            </div>
+          </article>
+
+          <!-- 15. audifonos3.jpg -->
+          <article class="tarjeta-producto" data-categoria="audio">
+            <figure class="tarjeta-imagen">
+              <img src="img/audifonos3.jpg" alt="Audífonos circumaurales negros NEXO Cobalt Pro con detalles azul cobalto">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Audio</span>
+                <span class="precio">L 1,990</span>
+              </div>
+              <h3>NEXO Cobalt Pro</h3>
+              <p>Audífonos circumaurales con detalles azul cobalto, aislamiento pasivo y control de volumen en cable.</p>
+            </div>
+          </article>
+
+          <!-- 16. mouse2.jpg -->
+          <article class="tarjeta-producto" data-categoria="perifericos">
+            <figure class="tarjeta-imagen">
+              <img src="img/mouse2.jpg" alt="Mouse ergonómico negro NEXO Pulse G7 RGB con iluminación lateral">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Periféricos</span>
+                <span class="precio">L 1,490</span>
+              </div>
+              <h3>NEXO Pulse G7 RGB</h3>
+              <p>Mouse ergonómico con bandas laterales RGB dinámicas, sensor de 16 000 DPI y 7 botones programables.</p>
+            </div>
+          </article>
+
+          <!-- 17. pantallapanoramica3.jpg -->
+          <article class="tarjeta-producto" data-categoria="monitores">
+            <figure class="tarjeta-imagen">
+              <img src="img/pantallapanoramica3.jpg" alt="Pantalla panorámica curva NEXO Apex 38 UltraWide de gran formato">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Monitores</span>
+                <span class="precio">L 16,900</span>
+              </div>
+              <h3>NEXO Apex 38 UltraWide</h3>
+              <p>Pantalla panorámica curva de 37.5 pulgadas WQHD+ a 180 Hz para edición avanzada y máxima inmersión.</p>
+            </div>
+          </article>
+
+          <!-- 18. microfono3.jpg -->
+          <article class="tarjeta-producto" data-categoria="audio">
+            <figure class="tarjeta-imagen">
+              <img src="img/microfono3.jpg" alt="Micrófono compacto de escritorio NEXO MiniPod USB negro mate con aro LED">
+            </figure>
+            <div class="tarjeta-cuerpo">
+              <div class="tarjeta-meta">
+                <span class="badge-categoria">Audio</span>
+                <span class="precio">L 1,690</span>
+              </div>
+              <h3>NEXO MiniPod USB</h3>
+              <p>Micrófono condensador compacto de escritorio con base circular ponderada y perilla frontal de ganancia.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: COMPARATIVA DE ESPECIFICACIONES (CON CSS GRID, SIN TABLAS) -->
+    <section id="comparativa" class="seccion seccion-alterna">
+      <div class="contenedor">
+        <header class="encabezado-seccion">
+          <h2>Comparativa de Setups</h2>
+          <p>Compara nuestras tres configuraciones recomendadas según tu flujo de trabajo diario.</p>
+        </header>
+
+        <div class="rejilla-comparativa">
+          <article class="tarjeta-plan">
+            <span class="plan-etiqueta">Nivel Entrada</span>
+            <h3>Setup Esencial</h3>
+            <p class="plan-precio">L 7,990 <span>/ kit</span></p>
+            <ul class="plan-lista">
+              <li><strong>Monitor:</strong> NEXO Curve24 FHD 165 Hz</li>
+              <li><strong>Mouse:</strong> NEXO Pulse G7 RGB 16K DPI</li>
+              <li><strong>Audio:</strong> Micrófono NEXO MiniPod USB</li>
+              <li><strong>Conectividad:</strong> HDMI 2.0 / USB Plug & Play</li>
+              <li><strong>Garantía:</strong> 1 año cobertura estándar</li>
+            </ul>
+            <a href="#contacto" class="btn btn-outline">Solicitar cotización</a>
+          </article>
+
+          <article class="tarjeta-plan plan-destacado">
+            <span class="plan-etiqueta">Más Elegido</span>
+            <h3>Setup Pro</h3>
+            <p class="plan-precio">L 14,290 <span>/ kit</span></p>
+            <ul class="plan-lista">
+              <li><strong>Monitor:</strong> NEXO View27 2K QHD 165 Hz</li>
+              <li><strong>Teclado:</strong> NEXO Key75 Celeste mecánico</li>
+              <li><strong>Mouse:</strong> NEXO Stealth Pro con Dock RGB</li>
+              <li><strong>Audio:</strong> Audífonos NEXO Arctic Studio</li>
+              <li><strong>Garantía:</strong> 2 años reemplazo directo</li>
+            </ul>
+            <a href="#contacto" class="btn btn-primario">Solicitar cotización</a>
+          </article>
+
+          <article class="tarjeta-plan">
+            <span class="plan-etiqueta">Alto Rendimiento</span>
+            <h3>Setup Estudio</h3>
+            <p class="plan-precio">L 22,900 <span>/ kit</span></p>
+            <ul class="plan-lista">
+              <li><strong>Monitor:</strong> NEXO Horizon 34 IPS UltraWide</li>
+              <li><strong>Periféricos:</strong> Key75 Celeste + Volt M1 Dock</li>
+              <li><strong>Audio:</strong> Sonic RGB + VoxStudio Pro</li>
+              <li><strong>Conectividad:</strong> USB-C Power Delivery 90W</li>
+              <li><strong>Garantía:</strong> 3 años soporte prioritario</li>
+            </ul>
+            <a href="#contacto" class="btn btn-outline">Solicitar cotización</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: CONTACTO Y ASESORÍA -->
+    <section id="contacto" class="seccion">
+      <div class="contenedor contenedor-angosto">
+        <header class="encabezado-seccion">
+          <h2>Asesoría Técnica</h2>
+          <p>¿Tienes dudas sobre compatibilidad o deseas armar un setup personalizado? Escríbenos.</p>
+        </header>
+
+        <form id="formulario-contacto" class="formulario-contacto" novalidate>
+          <div class="fila-formulario">
+            <div class="grupo-campo">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej. Camila Mendoza" autocomplete="name" required>
+              <span class="mensaje-error" id="error-nombre" role="alert"></span>
+            </div>
+
+            <div class="grupo-campo">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" placeholder="camila@ejemplo.com" autocomplete="email" required>
+              <span class="mensaje-error" id="error-correo" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="grupo-campo">
+            <label for="interes">Línea de interés</label>
+            <select id="interes" name="interes" required>
+              <option value="">Selecciona una categoría...</option>
+              <option value="perifericos">Periféricos (Teclados y Mouse)</option>
+              <option value="monitores">Monitores y Pantallas Panorámicas</option>
+              <option value="audio">Audio (Audífonos y Micrófonos)</option>
+              <option value="setup-completo">Setup Completo / Cotización</option>
+            </select>
+            <span class="mensaje-error" id="error-interes" role="alert"></span>
+          </div>
+
+          <div class="grupo-campo">
+            <label for="mensaje">Consulta técnica</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué equipo buscas o qué sistema operativo utilizas..." required></textarea>
+            <span class="mensaje-error" id="error-mensaje" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primario btn-bloque">Enviar consulta</button>
+          <p id="estado-formulario" class="estado-formulario" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-contenido">
+      <p><strong>NEXO Tech</strong> — Ingeniería y hardware minimalista.</p>
+      <p class="pie-copy">© 2026 NEXO Tech. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
